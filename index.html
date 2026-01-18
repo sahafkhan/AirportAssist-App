@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Airport Assistance Service</title>
+  <!-- Link to our CSS file -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <!-- NAVIGATION -->
+<nav class="navbar">
+  <h1 class="logo">AirportAssist</h1>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#book">Book Now</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Travel with Ease</h1>
+      <p>We pick you up from the gate, guide you through check-in, and help you board your flight smoothly.</p>
+      <a href="#book" class="btn-primary">Book Our Service</a>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services">
+    <h2>What We Offer</h2>
+    <div class="services-container">
+      <div class="service-box">
+        <img src="https://via.placeholder.com/150" alt="Gate Pickup" />
+        <h3>Gate Pickup</h3>
+        <p>We meet you at the arrival gate to assist with baggage and navigation.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://via.placeholder.com/150" alt="Check-in Assistance" />
+        <h3>Check-in Assistance</h3>
+        <p>We help with check-in, boarding passes, and baggage drop-off to save you time.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://via.placeholder.com/150" alt="Escort to Airplane" />
+        <h3>Escort to Airplane</h3>
+        <p>We guide you through security and lead you straight to your airplane gate.</p>
+      </div>
+    </div>
+  </section>
+
+
+ <!-- BOOKING SECTION -->
+<section id="book" class="booking">
+    <h2>Book Your Assistance</h2>
+    <form
+      action="https://api.web3forms.com/submit"
+      method="POST"
+      id="bookingForm"
+    >
+      <!-- Replace with your actual Access Key from Web3Forms -->
+      <input type="hidden" name="access_key" value="b177b0ae-5a48-4844-92ab-3d2c82f2d6da" />
+  
+      <!-- The subject of the email you will receive -->
+      <input type="hidden" name="subject" value="New Airport Assistance Booking" />
+  
+      <!-- The name that appears in the email "From" field -->
+      <input type="hidden" name="from_name" value="AirportAssist Website" />
+  
+      <!-- Tells Web3Forms to set the email typed below as the Reply-To address -->
+      <input type="hidden" name="reply_to" value="{email}" />
+  
+      <div class="form-group">
+        <label for="fullName">Full Name <span>*</span></label>
+        <input type="text" id="fullName" name="fullName" required />
+      </div>
+  
+      <div class="form-group">
+        <label for="flightNumber">Flight Number <span>*</span></label>
+        <input type="text" id="flightNumber" name="flightNumber" required />
+      </div>
+  
+      <div class="form-group">
+        <label for="arrivalDate">Arrival Date <span>*</span></label>
+        <input type="date" id="arrivalDate" name="arrivalDate" required />
+      </div>
+  
+      <div class="form-group">
+        <label for="arrivalTime">Arrival Time <span>*</span></label>
+        <input type="time" id="arrivalTime" name="arrivalTime" required />
+      </div>
+  
+      <!-- New Email Field -->
+      <div class="form-group">
+        <label for="email">Email <span>*</span></label>
+        <input type="email" id="email" name="email" required />
+      </div>
+  
+      <button type="submit" class="btn-primary">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+  
+  
+   
+
+  <!-- This paragraph will display a success or error message -->
+  <p id="formMessage"></p>
+</section>
+  
+  <!-- CONTACT / FAQ SECTION -->
+  <section id="contact" class="contact">
+    <h2>Contact & FAQ</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><strong>Email:</strong> support@airportassist.com</p>
+        <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+        <p><strong>Address:</strong> 123 Airport Ave, Terminal 1, City, Country</p>
+      </div>
+      <div class="faq">
+        <h3>Frequently Asked Questions</h3>
+        <p><strong>1. How early should I book the service?</strong></p>
+        <p>We recommend booking at least 24 hours in advance.</p>
+        <p><strong>2. What if my flight is delayed?</strong></p>
+        <p>We track your flight and adjust our pickup time accordingly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2024 AirportAssist. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Link to JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
